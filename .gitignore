@@ -245,4 +245,7 @@ uv.lock
 dataset/
 data/
 wandb
+exp/
+videos/
+weights/
 
