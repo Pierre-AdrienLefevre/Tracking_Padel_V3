@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Black">
+    <option name="sdkName" value="uv (TracknetV3)" />
+  </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="uv (TracknetV3)" project-jdk-type="Python SDK" />
+</project>
